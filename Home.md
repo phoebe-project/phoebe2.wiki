@@ -8,5 +8,5 @@ Please visit [phoebe-project.org](http://phoebe-project.org) to find [Tutorials 
 
 # For developers
 
-* [git basics](https://github.com/phoebe-project/phoebe2/wiki/git_basics)
-* [PHOEBE development workflow](https://github.com/phoebe-project/phoebe2/wiki/git_phoebe_devel)
+* [git basics](https://github.com/phoebe-project/phoebe2/wiki/git-basics)
+* [PHOEBE development workflow](https://github.com/phoebe-project/phoebe2/wiki/PHOEBE-development-workflow)
