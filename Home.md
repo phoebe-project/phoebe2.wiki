@@ -10,3 +10,4 @@ Please visit [phoebe-project.org](http://phoebe-project.org) to find [Tutorials 
 
 * [git basics](https://github.com/phoebe-project/phoebe2/wiki/git-basics)
 * [PHOEBE development workflow](https://github.com/phoebe-project/phoebe2/wiki/PHOEBE-development-workflow)
+* [Release Schedule](httpss://github.com/phoebe-project/phoebe2/wiki/Release-Schedule)
