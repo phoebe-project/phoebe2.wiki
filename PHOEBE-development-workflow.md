@@ -5,6 +5,7 @@
 * `git config --global credential.helper store` to permanently store your credentials (NOTE: in plain text)
 * `git config --global pull.rebase true` to automatically rebase on pull and avoid merge log messages
 * `git config --global push.default current` to automatically commit to your current working branch
+* `git config --global push.default simple` to commit to your current branch only, as opposed to all branches that have changes
 
 # Making changes to code
 
