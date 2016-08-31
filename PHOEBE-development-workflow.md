@@ -7,6 +7,10 @@
 * `git config --global push.default current` to automatically commit to your current working branch
 * `git config --global push.default simple` to commit to your current branch only, as opposed to all branches that have changes
 
+# Branching model
+
+For now, all development can happen in local or remote (github) branches and then merged back to the master branch.  Once we release we may switch to a model similar to the one described here: http://nvie.com/posts/a-successful-git-branching-model/
+
 # Making changes to code
 
 If you're a member of phoebe-devel:
