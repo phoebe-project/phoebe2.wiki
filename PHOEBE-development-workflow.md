@@ -41,3 +41,8 @@ If you're a member of phoebe-devel:
 
 If you're not a member of phoebe-devel:
 * feel free to fork the repository and submit a pull request
+
+# GIT GUIs
+
+[gitkraken](https://www.gitkraken.com/) is an awesome cross-platform user-interface for dealing with all the branching/merging/committing/stashing/pushing stuff.
+
