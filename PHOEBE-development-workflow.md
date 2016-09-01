@@ -26,8 +26,8 @@ If you're a member of phoebe-devel:
   * `git pull` to update the master branch with any changes on github
   * `git merge <yourbranch>` to merge your local branch with master (locally)
   * deal with merging any conflicting files by editing the files (you'll see diff markers where automatic merge failed)
-  * `git commit` to stage all your changes and the merges and provide the logger message
-  * `git push` to upload your changes to githubs master branch
+  * `git commit` to stage all your changes and the merges and provide the logger message - try to avoid leaving a "Merge <local branch> with master" as your message, instead summarize the whole commit
+  * `git push` to upload your changes to github's master branch
   * `git branch -d <yourbranch>` to delete your temporary branch, the changes should all now be in master
 * **Option 2:** to push your branch to github to collaborate with another user (*NOTE*: the branchname will live forever in github, so please name it something relatively informative):
   * `git config --global push.default current` (if you haven't already) to set your options to commit to the current branch by default
