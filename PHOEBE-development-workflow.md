@@ -46,6 +46,10 @@ If you're not a member of phoebe-devel:
 
 Any major new feature should be done in a github branch and then merged via a pull-request.  If the merge cannot be done without conflicts, *don't* follow github's suggestions to do the merge manually, but instead merge **development** into your **feature** branch, commit and push, and then the pull-request should show that it can be merged automatically.
 
+Pull requests shouldn't be merged until travis has a chance to pass all tests.
+
+Pull requests should be squashed if it encompasses a single feature by a single user, otherwise choose "create a merge commit"
+
 # GIT GUIs
 
 [gitkraken](https://www.gitkraken.com/) is an awesome cross-platform user-interface for dealing with all the branching/merging/committing/stashing/pushing stuff.
