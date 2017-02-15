@@ -1,4 +1,5 @@
-* run all tests - tutorials, example scripts, nosetests
+* confirm that branch is passing all travis tests
+* run and update outputs for all tutorials/examples in phoebe2-docs branch corresponding to release
 * archive documentation on website to and tag with the release version
 * change, commit, and push any necessary updates to README (version, point to correct version of documentation, etc)
 * change, commit, and push `__version__` in `phoebe/__init__.py` 
