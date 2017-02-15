@@ -10,6 +10,7 @@
 * create, merge, and close pull request from release-2.X.X to master
 * delete the release-2.X.X branch (should now be merged into master)
 * create and publish release in the [release tab](https://github.com/phoebe-project/phoebe2/releases)
+* create, merge, and close pull request for 2.X.X into master for phoebe2-docs
 * release on pip
   * see [pip documentation](https://packaging.python.org/distributing/#semantic-versioning-preferred)
   * make sure you have a ~/.pypirc ([more info](https://wiki.python.org/moin/TestPyPI))
