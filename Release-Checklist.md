@@ -11,6 +11,23 @@
 * delete the release-2.X.X branch (should now be merged into master)
 * create and publish release in the [release tab](https://github.com/phoebe-project/phoebe2/releases)
 * release on pip
-  * 
+  * see [pip documentation](https://packaging.python.org/distributing/#semantic-versioning-preferred)
+  * make sure you have a ~/.pypirc ([more info](https://wiki.python.org/moin/TestPyPI))
+  * make sure you have twine installed (`sudo pip install twine`)
+  * build distribution releases (`python setup.py sdist`)
+  * upload to test server (`twine upload -r testpypi -u <username> -p <password> dist/phoebe-<VERSION>.tar.gz`)
+    * may need to register first (swap upload with register)
+  * test installing from test server (see below, but use `pip install -i https://testpypi.python.org/pypi phoebe`)
+    * if any problems, you'll need to TEMPORARILY append .rc1 etc to the end of the release tag in setup.py in order to upload a new version to the testpypi server.  MAKE SURE to remove and not commit these changes.
+  * upload to pypi server (`twine upload -r pypi -u <username> -p <password> dist/phoebe-<VERSION>.tar.gz`)
+  * test installing from pypi server (see below)
 * test pip release in virtualenv
-  * 
+  * make sure you have virtualenv installed (`sudo pip install virtualenv`)
+  * create temporary virtualenv (`virtualenv ~/.tmpvirtualenv`)
+  * activate virtualenv (`source ~/.tmpvirtualenv/bin/activate`)
+  * install requirements (`pip install numpy scipy astropy`)
+     * not sure why the install_requires versions is causing an issue with automatically fetching.  Numpy will always be needed first, though, since it's used for the installation itself.
+  * install phoebe from pip (`pip install phoebe` or `pip install -i https://testpypi.python.org/pypi phoebe` for test version)
+  * run tests (or at least confirm that you can import phoebe from within python)
+  * leave virtualenv (`deactivate`)
+  * delete virtualenv (`rm -rf ~/.tmpvirtualenv`)
