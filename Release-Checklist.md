@@ -2,7 +2,7 @@
 * merge master into release-2.X.X to prepare for pull-request into master
 * confirm that release-2.X.X is passing all travis tests
 * run and update outputs for all tutorials/examples in phoebe2-docs branch corresponding to release
-* archive documentation on website to and tag with the release version (see README in website source)
+* archive documentation on website, tag with the release version, and change default docs (see README in website source)
 * change, commit, and push any necessary updates to README (version, point to correct version of documentation, etc)
 * change, commit, and push `__version__` in `phoebe/__init__.py` 
 * change, commit, and push version, description, and download_url in `phoebe/setup.py`
