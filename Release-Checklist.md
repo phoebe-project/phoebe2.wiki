@@ -26,9 +26,9 @@
   * make sure you have virtualenv installed (`sudo pip install virtualenv`)
   * create temporary virtualenv (`virtualenv ~/.tmpvirtualenv`)
   * activate virtualenv (`source ~/.tmpvirtualenv/bin/activate`)
-  * install requirements (`pip install numpy scipy astropy`)
+  * install requirements (`pip install --no-cache-dir numpy scipy astropy`)
      * not sure why the install_requires versions is causing an issue with automatically fetching.  Numpy will always be needed first, though, since it's used for the installation itself.
-  * install phoebe from pip (`pip install phoebe` or `pip install -i https://testpypi.python.org/pypi phoebe` for test version)
+  * install phoebe from pip (`pip install --no-cache-dir phoebe` or `pip install -i https://testpypi.python.org/pypi --no-cache-dir phoebe` for test version)
   * run tests (or at least confirm that you can import phoebe from within python)
   * leave virtualenv (`deactivate`)
   * delete virtualenv (`rm -rf ~/.tmpvirtualenv`)
