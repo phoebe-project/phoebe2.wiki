@@ -7,7 +7,7 @@
 * change, commit, and push `__version__` in `phoebe/__init__.py` 
 * change, commit, and push version, description, and download_url in `phoebe/setup.py`
 * in `phoebe2-tables/passbands`: run update_list.py, commit changes
-* create, merge, and close pull request from release-2.X.X to master
+* create, merge, and close pull request from release-2.X.X to master (make sure not to squash or rebase so everyone can be credited with their commits)
 * delete the release-2.X.X branch (should now be merged into master)
 * create and publish release in the [release tab](https://github.com/phoebe-project/phoebe2/releases)
 * create, merge, and close pull request for 2.X.X into master for phoebe2-docs
